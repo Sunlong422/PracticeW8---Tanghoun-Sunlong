@@ -22,27 +22,27 @@ void main() async {
 }
 
 class User {
-  final String name;
+  final String phone;
   final String email;
 
-  User({required this.name, required this.email});
+  User({required this.phone, required this.email});
 
   static User fromJson(Map<String, dynamic> json) {
-    const String nameKey = 'name';
+    const String phoneKey = 'phone';
     const String emailKey = 'email';
 
-    assert(json[nameKey] is String);
+    assert(json[phoneKey] is String);
     assert(json[emailKey] is String);
 
-    String name = json[nameKey];
+    String phone = json[phoneKey];
     String email = json[emailKey];
 
-    return User(name: name, email: email);
+    return User(phone: phone, email: email);
   }
 
   @override
   String toString() {
-    return "name : $name - email: $email";
+    return "phone : $phone - email: $email";
   }
 }
 
